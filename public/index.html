@@ -135,7 +135,7 @@ const PAGE=location.origin+'/';
 const COMBO_OFF=100,COMBO_MIN=2;
 const $=i=>document.getElementById(i),S=window.SAREES||[];
 const el=(t,p={},...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k);return e};
-const cats=[...new Set(S.map(s=>s.category))],slug=c=>c.toLowerCase().replace(/[^a-z0-9]+/g,'-');
+const cats=[...new Set(S.map(s=>s.category))],slug=c=>c.toLowerCase().replace(/[^a-z0-9]+/g,'-')+(/[a-z0-9]/i.test(c)?'':cats.indexOf(c));
 const END=new Date(window.LAUNCH_ENDS||0),launch=Date.now()<END;
 const day=(d,o)=>d.toLocaleDateString('en-IN',{day:'numeric',month:'long',timeZone:'Asia/Kolkata',...o});
 const now=s=>launch||s.regular==null?s.price:s.regular,offer=s=>launch&&!s.sold&&s.price!=null&&s.regular>s.price;

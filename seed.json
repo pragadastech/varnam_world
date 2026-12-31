@@ -1,0 +1,309 @@
+{
+ "launchEnds": "2027-02-01T00:00:00+05:30",
+ "next": 24,
+ "sarees": [
+  {
+   "code": "VW-001",
+   "category": "Kanchi style",
+   "name": "Mustard gold with magenta border",
+   "text": "Mustard gold body with an all-over floral zari pattern. Wide magenta and gold border with paisley motifs, and a matching pallu.",
+   "price": 2500,
+   "sold": false,
+   "photos": [
+    "vw-001-1",
+    "vw-001-2",
+    "vw-001-3"
+   ],
+   "regular": 2950
+  },
+  {
+   "code": "VW-002",
+   "category": "Kanchi style",
+   "name": "Teal green with violet border",
+   "text": "Teal green body with silver-toned vines and violet drop-shaped motifs. Wide violet and gold border with a rich gold pallu.",
+   "price": 2500,
+   "sold": false,
+   "photos": [
+    "vw-002-1",
+    "vw-002-2",
+    "vw-002-3"
+   ],
+   "regular": 2950
+  },
+  {
+   "code": "VW-003",
+   "category": "Kanchi style",
+   "name": "Sea green with red border",
+   "text": "Sea green body with a silver-toned pattern and small red tree motifs. Wide red and gold border with large leaf-shaped motifs.",
+   "price": 2500,
+   "sold": false,
+   "photos": [
+    "vw-003-1",
+    "vw-003-2",
+    "vw-003-3"
+   ],
+   "regular": 2950
+  },
+  {
+   "code": "VW-004",
+   "category": "Kanchi style",
+   "name": "Pale gold with red border",
+   "text": "Pale gold body with silver-toned florals and small red butterfly motifs. Red and gold floral border with a diamond-patterned pallu.",
+   "price": 2500,
+   "sold": false,
+   "photos": [
+    "vw-004-1",
+    "vw-004-2",
+    "vw-004-3"
+   ],
+   "regular": 2950
+  },
+  {
+   "code": "VW-005",
+   "category": "Kanchi style",
+   "name": "Peach pink with purple border",
+   "text": "Peach pink body with an all-over floral zari pattern. Wide purple and gold border with paisley motifs.",
+   "price": 2500,
+   "sold": false,
+   "photos": [
+    "vw-005-1",
+    "vw-005-2"
+   ],
+   "regular": 2950
+  },
+  {
+   "code": "VW-006",
+   "category": "Pochampalli",
+   "name": "Coral red with gold border",
+   "text": "Coral red body with a geometric Pochampalli pattern in blue, maroon and cream. Wide gold border, a gold pallu with purple motifs, and plain purple contrast fabric.",
+   "price": 1300,
+   "sold": false,
+   "photos": [
+    "vw-006-1",
+    "vw-006-2",
+    "vw-006-3",
+    "vw-006-4"
+   ],
+   "regular": 1530
+  },
+  {
+   "code": "VW-007",
+   "category": "Pochampalli",
+   "name": "Lime green with gold border",
+   "text": "Lime green body with a geometric Pochampalli pattern in green, rust and cream. Wide gold border, a gold pallu with purple motifs, and plain purple contrast fabric.",
+   "price": 1300,
+   "sold": false,
+   "photos": [
+    "vw-007-1",
+    "vw-007-3"
+   ],
+   "regular": 1530
+  },
+  {
+   "code": "VW-008",
+   "category": "Pochampalli",
+   "name": "Slate blue with gold border",
+   "text": "Slate blue body with a geometric Pochampalli pattern in pink, navy and cream. Wide gold border, a gold pallu with dark motifs, and plain brown contrast fabric.",
+   "price": 1300,
+   "sold": false,
+   "photos": [
+    "vw-008-1",
+    "vw-008-2",
+    "vw-008-3"
+   ],
+   "regular": 1530
+  },
+  {
+   "code": "VW-009",
+   "category": "Pochampalli",
+   "name": "Purple with green and gold",
+   "text": "Purple body with a floral geometric Pochampalli pattern in green and cream. Wide gold border, a gold pallu with green motifs, and plain green contrast fabric.",
+   "price": 1300,
+   "sold": false,
+   "photos": [
+    "vw-009-1",
+    "vw-009-3"
+   ],
+   "regular": 1530
+  },
+  {
+   "code": "VW-010",
+   "category": "Pochampalli",
+   "name": "Blue with red and gold",
+   "text": "Blue body with a floral geometric Pochampalli pattern in cream, navy and maroon. Wide gold border, a gold pallu with red motifs, and plain red contrast fabric.",
+   "price": 1300,
+   "sold": false,
+   "photos": [
+    "vw-010-1",
+    "vw-010-3"
+   ],
+   "regular": 1530
+  },
+  {
+   "code": "VW-011",
+   "category": "Banarasi style",
+   "name": "Royal purple brocade",
+   "text": "Royal purple body with round floral motifs woven in pale gold tones. Ornate border and a heavily patterned pallu.",
+   "price": 1250,
+   "sold": false,
+   "photos": [
+    "vw-011-1",
+    "vw-011-2"
+   ],
+   "regular": 1475
+  },
+  {
+   "code": "VW-012",
+   "category": "Banarasi style",
+   "name": "Rani pink brocade",
+   "text": "Rani pink body with round floral motifs in pale gold tones. Ornate border and a heavily patterned pallu.",
+   "price": 1250,
+   "sold": false,
+   "photos": [
+    "vw-012-1",
+    "vw-012-2"
+   ],
+   "regular": 1475
+  },
+  {
+   "code": "VW-013",
+   "category": "Banarasi style",
+   "name": "Teal brocade",
+   "text": "Teal body with round floral motifs in pale gold tones. Ornate border and a heavily patterned pallu.",
+   "price": 1250,
+   "sold": false,
+   "photos": [
+    "vw-013-1",
+    "vw-013-2"
+   ],
+   "regular": 1475
+  },
+  {
+   "code": "VW-014",
+   "category": "Cotton",
+   "name": "Dark green with magenta border",
+   "text": "Dark green body with small mustard motifs. Wide magenta border with peacock motifs, mustard stripes on the pallu and a tasselled edge.",
+   "price": 800,
+   "sold": false,
+   "photos": [
+    "vw-014-1",
+    "vw-014-2"
+   ],
+   "regular": 945
+  },
+  {
+   "code": "VW-015",
+   "category": "Cotton",
+   "name": "Black checks with mustard border",
+   "text": "Black and white checked body. Mustard border with red temple-style motifs, and a pallu with purple and gold checks.",
+   "price": 800,
+   "sold": false,
+   "photos": [
+    "vw-015-1",
+    "vw-015-2"
+   ],
+   "regular": 945
+  },
+  {
+   "code": "VW-016",
+   "category": "Cotton",
+   "name": "Navy with pink border",
+   "text": "Plain navy body. Bright pink border with gold motifs, and a pallu with pink stripes.",
+   "price": 800,
+   "sold": false,
+   "photos": [
+    "vw-016-1",
+    "vw-016-2"
+   ],
+   "regular": 945
+  },
+  {
+   "code": "VW-017",
+   "category": "Cotton",
+   "name": "Green checks with pink border",
+   "text": "Green body with fine pink checks and small gold motifs. Pink and gold temple-style border with a tasselled edge.",
+   "price": 800,
+   "sold": false,
+   "photos": [
+    "vw-017-1",
+    "vw-017-2"
+   ],
+   "regular": 945
+  },
+  {
+   "code": "VW-018",
+   "category": "Embroidered",
+   "name": "Mauve pink with wine blouse",
+   "text": "Mauve pink saree with embroidered floral motifs and tassels. Comes with a wine blouse piece with gold-toned embroidered lines.",
+   "price": 850,
+   "sold": false,
+   "photos": [
+    "vw-018-1",
+    "vw-018-2"
+   ],
+   "regular": 1000
+  },
+  {
+   "code": "VW-019",
+   "category": "Embroidered",
+   "name": "Mustard yellow with green blouse",
+   "text": "Mustard yellow saree with green embroidered floral motifs and tassels. Comes with a dark green blouse piece with embroidered lines.",
+   "price": 850,
+   "sold": false,
+   "photos": [
+    "vw-019-1",
+    "vw-019-2"
+   ],
+   "regular": 1000
+  },
+  {
+   "code": "VW-020",
+   "category": "Embroidered",
+   "name": "Lavender with violet blouse",
+   "text": "Lavender saree with violet embroidered floral motifs and tassels. Comes with a deep violet blouse piece with gold-toned embroidered lines.",
+   "price": 850,
+   "sold": false,
+   "photos": [
+    "vw-020-1",
+    "vw-020-2"
+   ],
+   "regular": 1000
+  },
+  {
+   "code": "VW-021",
+   "category": "Embroidered",
+   "name": "Rose pink with red blouse",
+   "text": "Rose pink saree with red embroidered floral motifs and tassels. Comes with a red blouse piece with gold-toned embroidered lines.",
+   "price": 850,
+   "sold": false,
+   "photos": [
+    "vw-021-1"
+   ],
+   "regular": 1000
+  },
+  {
+   "code": "VW-022",
+   "category": "Embroidered",
+   "name": "Sky teal with navy blouse",
+   "text": "Sky teal saree with navy embroidered floral motifs and tassels. Comes with a navy blouse piece with gold-toned embroidered lines.",
+   "price": 850,
+   "sold": false,
+   "photos": [
+    "vw-022-1"
+   ],
+   "regular": 1000
+  },
+  {
+   "code": "VW-023",
+   "category": "Embroidered",
+   "name": "Olive green with dark green blouse",
+   "text": "Olive green saree with dark green embroidered floral motifs and tassels. Comes with a dark green blouse piece with gold-toned embroidered lines.",
+   "price": 850,
+   "sold": false,
+   "photos": [
+    "vw-023-1"
+   ],
+   "regular": 1000
+  }
+ ]
+}

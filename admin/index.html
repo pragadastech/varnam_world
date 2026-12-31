@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Varnam World admin</title>
+<link rel="icon" href="/logo.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light;--deep:#300109;--wine:#68041e;--gold:#e9b35c;--pale:#fbe3b5;--ink:#2b0a12;--soft:#75545b;--line:#e6d3d3}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.1;margin:0}p{margin:0}
+button,input,textarea{font:inherit;color:inherit}
+input,textarea{width:100%;min-height:46px;padding:10px 13px;border:1px solid #c9abb0;border-radius:6px;background:#fff}
+textarea{resize:vertical;display:block}label{font-weight:600;display:grid;gap:6px;align-content:start}
+.hint,label small{font-weight:400;color:var(--soft);font-size:14px}
+button,.btn{min-height:44px;border-radius:6px;border:1px solid #c9abb0;background:#fff;padding:8px 16px;cursor:pointer;font-weight:600}
+button:hover{border-color:var(--wine)}button:disabled{opacity:.5;cursor:default}
+.main{background:var(--wine);border-color:var(--wine);color:#fff}.bad{color:#a3141b}
+:focus-visible{outline:3px solid #c98a2b;outline-offset:2px}
+.wrap{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}
+header{background:var(--deep);color:var(--pale)}header .wrap{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;padding-block:12px}
+header h1{font-size:26px;margin-right:auto}header button,header a{background:none;border:0;color:var(--pale);text-decoration:underline;padding:10px 6px;font-weight:600;min-height:44px}
+#login{max-width:420px;margin:clamp(20px,8vh,90px) auto;padding:24px 16px;display:grid;gap:16px;text-align:center}#login label{text-align:left}#login img{width:190px;border-radius:50%;margin:auto}
+.bar{display:grid;grid-template-columns:auto auto 1fr;gap:12px;margin-block:22px 14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips button{border-radius:99px;font-weight:500;padding:6px 15px}.chips button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);font-weight:600}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:26px 18px;margin-block:22px 70px}
+.card{border:0;padding:0;text-align:left;font-weight:400;display:flex;flex-direction:column;justify-content:flex-start;border-radius:0}
+.card figure{margin:0 0 8px;position:relative;aspect-ratio:3/4;width:100%;background:#f3e6e4;border-radius:6px;overflow:hidden}.card img{width:100%;height:100%;object-fit:cover;display:block}
+.card figure span{position:absolute;left:8px;bottom:8px;background:var(--deep);color:var(--pale);font-size:13px;padding:3px 9px;border-radius:99px}
+.card h3{font-size:19px}.card p{color:var(--soft);font-size:14px}.card strong{color:var(--wine)}
+dialog{border:0;border-radius:10px;padding:0;width:min(760px,calc(100vw - 20px));max-height:calc(100dvh - 20px);color:var(--ink)}dialog::backdrop{background:#300109c4}
+dialog form{padding:clamp(16px,3vw,28px);display:grid;gap:16px}dialog h2{font-size:28px;color:var(--wine)}
+#shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:10px}
+.shot{position:relative;aspect-ratio:3/4;border-radius:6px;overflow:hidden;background:#f3e6e4}.shot img{width:100%;height:100%;object-fit:cover;display:block}
+.shot button{position:absolute;padding:0;border:0;color:#fff;background:#300109d9}.shot .x{top:4px;right:4px;width:40px;min-height:40px;border-radius:50%;font-size:20px}.shot .first{left:0;right:0;bottom:0;border-radius:0;font-size:13px;min-height:36px;width:100%}
+.shot em{position:absolute;left:0;right:0;bottom:0;background:var(--gold);font-style:normal;font-size:13px;font-weight:600;text-align:center;padding:8px}
+#drop{position:relative;border:2px dashed #b98088;border-radius:8px;background:#fdf6f2;padding:18px;text-align:center}#drop input{position:absolute;inset:0;height:100%;opacity:0;cursor:pointer}#drop:focus-within{outline:3px solid #c98a2b}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.check{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:500}.check input{width:20px;height:20px;min-height:0;flex:none;accent-color:var(--wine)}
+.row{display:flex;flex-wrap:wrap;gap:10px;position:sticky;bottom:0;background:#fff;padding-block:12px}.end{margin-left:auto}
+.pr{display:grid;grid-template-columns:48px minmax(0,1fr) 112px 112px;gap:10px;align-items:center;padding-block:8px;border-bottom:1px solid var(--line)}.pr img{width:48px;height:64px;object-fit:cover;border-radius:4px}.pr b{display:block;line-height:1.25}.pr span{font-size:14px;color:var(--soft)}.pr.head{font-size:14px;font-weight:600}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--deep);color:#fff;padding:12px 20px;border-radius:8px;z-index:9;max-width:calc(100vw - 32px)}
+#warn{background:#ffe1a8;padding:12px 16px;border-radius:8px;margin-top:18px}
+@media(max-width:640px){.bar{grid-template-columns:1fr 1fr}#find{grid-column:1/-1}#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}.pr{grid-template-columns:minmax(0,1fr) 88px 88px}.pr img,.pr.head i{display:none}.pr input{padding:8px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><h1>Varnam World admin</h1><a href="/" target="_blank" rel="noopener">View shop</a><button id="logout" type="button" hidden>Sign out</button></div></header>
+<form id="login" hidden><img src="/logo.jpg" alt="Varnam World"><h2>Sign in</h2>
+  <label for="pw">Admin password<input id="pw" type="password" autocomplete="current-password"></label>
+  <p id="lmsg" class="bad" role="alert"></p><button class="main">Sign in</button></form>
+<main class="wrap" id="app" hidden>
+  <p id="warn" hidden>Storage is not attached in Railway, so changes will be lost at the next deploy.</p>
+  <div class="bar"><button class="main" id="add" type="button">Add saree</button><button id="setp" type="button">Set prices</button><input id="find" type="search" aria-label="Search sarees" placeholder="Search name, code or category"></div>
+  <div id="filters" class="chips" role="group" aria-label="Filter by category"></div>
+  <div id="grid"></div>
+</main>
+<dialog id="dlg" aria-labelledby="dt"><form id="edit" novalidate>
+  <h2 id="dt"></h2>
+  <div id="shots"></div>
+  <div id="drop"><b>Add photos</b><br><span class="hint">Choose or drag photos here</span><input id="files" type="file" accept="image/*" multiple aria-label="Add photos"></div>
+  <label class="check" for="split" id="splitrow" hidden><input id="split" type="checkbox">Each photo is a different saree</label>
+  <label for="cat">Category<input id="cat" maxlength="50" autocomplete="off"></label><div id="cats" class="chips"></div>
+  <label for="nm">Name<input id="nm" maxlength="100"></label>
+  <label for="tx">Description<textarea id="tx" rows="4" maxlength="1500"></textarea></label>
+  <div class="two"><label for="pr"><span id="prl"></span><input id="pr" inputmode="numeric" maxlength="10" placeholder="For example 1300"></label>
+    <label for="rg" id="rgrow"><span id="rgl"></span><input id="rg" inputmode="numeric" maxlength="10"></label></div>
+  <p class="hint" id="rgn"></p>
+  <label class="check" for="sold"><input id="sold" type="checkbox">Sold out</label>
+  <p id="emsg" class="bad" role="alert"></p>
+  <div class="row"><button class="main" id="save">Save</button><button type="button" id="close">Close</button><button type="button" id="del" class="end bad">Delete</button></div>
+</form></dialog>
+<dialog id="pdlg" aria-labelledby="pt"><form id="plist" novalidate><h2 id="pt">Set prices</h2><p class="hint" id="ph"></p><div id="prows"></div><p id="pmsg" class="bad" role="alert"></p>
+  <div class="row"><button class="main" id="psave">Save prices</button><button type="button" id="pclose">Close</button></div></form></dialog>
+<div id="toast" role="status" hidden></div>
+<script src="/admin/admin.js"></script>
+</body>
+</html>
